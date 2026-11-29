@@ -2,6 +2,7 @@
 
 **[FreeProxyAPI](Home)**
 
+- [Настройка AI-агентов (`freeproxy-setup`)](agents)
 - [API](api)
 - [Архитектура](architecture)
 - [Авторизация в браузере](auth)

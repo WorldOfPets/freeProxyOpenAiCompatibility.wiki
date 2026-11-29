@@ -6,6 +6,7 @@
 
 | Раздел | Исходник |
 |---|---|
+| [Настройка AI-агентов (`freeproxy-setup`)](agents) | [docs/agents.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/agents.md) |
 | [API](api) | [docs/api.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/api.md) |
 | [Архитектура](architecture) | [docs/architecture.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/architecture.md) |
 | [Авторизация в браузере](auth) | [docs/auth.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/auth.md) |
