@@ -6,6 +6,7 @@
 - [API](api)
 - [Архитектура](architecture)
 - [Авторизация в браузере](auth)
+- [Подключение GigaChat (Sber)](gigachat)
 - [Native Python port (one process, no upstream services)](native-port)
 - [OpenCode V2: подключение FreeProxyAPI](opencode)
 - [Провайдеры](providers)

@@ -10,6 +10,7 @@
 | [API](api) | [docs/api.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/api.md) |
 | [Архитектура](architecture) | [docs/architecture.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/architecture.md) |
 | [Авторизация в браузере](auth) | [docs/auth.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/auth.md) |
+| [Подключение GigaChat (Sber)](gigachat) | [docs/gigachat.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/gigachat.md) |
 | [Native Python port (one process, no upstream services)](native-port) | [docs/native-port.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/native-port.md) |
 | [OpenCode V2: подключение FreeProxyAPI](opencode) | [docs/opencode.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/opencode.md) |
 | [Провайдеры](providers) | [docs/providers.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/providers.md) |
