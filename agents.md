@@ -32,7 +32,8 @@ uv run freeproxy-setup --agent all --yes
 
 ## Гайды по агентам
 
-- [OpenCode](opencode) — проверено вживую; `opencode.jsonc`.
+- [OpenCode](opencode) — проверено вживую; `opencode.jsonc` и
+  мульти-агентный пример `examples/opencode-multi-agent.jsonc`.
 - [Codex CLI](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/agents/codex.md) — проверено на 0.80.0; версии 0.84+ и мосты.
 - [Continue](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/agents/continue.md) — проверено через Continue CLI (`continue-ok`).
 - [Cline](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/agents/cline.md) — проверено вручную в UI.
