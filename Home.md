@@ -12,6 +12,7 @@
 | [Авторизация в браузере](auth) | [docs/auth.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/auth.md) |
 | [Подключение GigaChat (Sber)](gigachat) | [docs/gigachat.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/gigachat.md) |
 | [Нативный порт на Python (один процесс, без внешних сервисов)](native-port) | [docs/native-port.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/native-port.md) |
+| [Демо FreeProxyAPI в десктопном OpenCode: без входа и без ключа](opencode-demo-desktop) | [docs/opencode-demo-desktop.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/opencode-demo-desktop.md) |
 | [OpenCode V2: подключение FreeProxyAPI](opencode) | [docs/opencode.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/opencode.md) |
 | [Провайдеры](providers) | [docs/providers.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/providers.md) |
 | [Rate limiting](rate-limiting) | [docs/rate-limiting.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/rate-limiting.md) |
