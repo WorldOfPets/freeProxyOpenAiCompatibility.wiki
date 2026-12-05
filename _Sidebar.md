@@ -6,6 +6,7 @@
 - [API](api)
 - [Архитектура](architecture)
 - [Авторизация в браузере](auth)
+- [Egress-прокси (opt-in пул)](egress-proxy)
 - [Подключение GigaChat (Sber)](gigachat)
 - [Нативный порт на Python (один процесс, без внешних сервисов)](native-port)
 - [Демо FreeProxyAPI в десктопном OpenCode: без входа и без ключа](opencode-demo-desktop)
