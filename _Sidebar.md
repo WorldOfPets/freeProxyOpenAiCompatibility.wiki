@@ -13,3 +13,4 @@
 - [Провайдеры](providers)
 - [Rate limiting](rate-limiting)
 - [Troubleshooting](troubleshooting)
+- [Human-in-the-loop верификация](verification)
