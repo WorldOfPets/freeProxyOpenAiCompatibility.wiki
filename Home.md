@@ -18,4 +18,5 @@
 | [Провайдеры](providers) | [docs/providers.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/providers.md) |
 | [Rate limiting](rate-limiting) | [docs/rate-limiting.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/rate-limiting.md) |
 | [Troubleshooting](troubleshooting) | [docs/troubleshooting.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/troubleshooting.md) |
+| [Локальный веб-интерфейс (`/ui`)](ui) | [docs/ui.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/ui.md) |
 | [Human-in-the-loop верификация](verification) | [docs/verification.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/verification.md) |

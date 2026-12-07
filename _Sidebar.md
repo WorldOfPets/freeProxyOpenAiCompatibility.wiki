@@ -14,4 +14,5 @@
 - [Провайдеры](providers)
 - [Rate limiting](rate-limiting)
 - [Troubleshooting](troubleshooting)
+- [Локальный веб-интерфейс (`/ui`)](ui)
 - [Human-in-the-loop верификация](verification)
