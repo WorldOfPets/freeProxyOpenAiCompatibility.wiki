@@ -15,6 +15,7 @@
 | [Нативный порт на Python (один процесс, без внешних сервисов)](native-port) | [docs/native-port.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/native-port.md) |
 | [Демо FreeProxyAPI в десктопном OpenCode: без входа и без ключа](opencode-demo-desktop) | [docs/opencode-demo-desktop.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/opencode-demo-desktop.md) |
 | [OpenCode V2: подключение FreeProxyAPI](opencode) | [docs/opencode.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/opencode.md) |
+| [Portable-релизы (Windows и Linux)](portable) | [docs/portable.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/portable.md) |
 | [Провайдеры](providers) | [docs/providers.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/providers.md) |
 | [Rate limiting](rate-limiting) | [docs/rate-limiting.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/rate-limiting.md) |
 | [Troubleshooting](troubleshooting) | [docs/troubleshooting.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/troubleshooting.md) |

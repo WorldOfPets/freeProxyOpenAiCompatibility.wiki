@@ -11,6 +11,7 @@
 - [Нативный порт на Python (один процесс, без внешних сервисов)](native-port)
 - [Демо FreeProxyAPI в десктопном OpenCode: без входа и без ключа](opencode-demo-desktop)
 - [OpenCode V2: подключение FreeProxyAPI](opencode)
+- [Portable-релизы (Windows и Linux)](portable)
 - [Провайдеры](providers)
 - [Rate limiting](rate-limiting)
 - [Troubleshooting](troubleshooting)
