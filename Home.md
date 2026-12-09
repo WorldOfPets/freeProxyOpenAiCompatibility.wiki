@@ -10,8 +10,11 @@
 | [API](api) | [docs/api.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/api.md) |
 | [Архитектура](architecture) | [docs/architecture.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/architecture.md) |
 | [Авторизация в браузере](auth) | [docs/auth.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/auth.md) |
+| [Конфигурация](configuration) | [docs/configuration.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/configuration.md) |
 | [Egress-прокси (opt-in пул)](egress-proxy) | [docs/egress-proxy.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/egress-proxy.md) |
 | [Подключение GigaChat (Sber)](gigachat) | [docs/gigachat.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/gigachat.md) |
+| [Глоссарий](glossary) | [docs/glossary.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/glossary.md) |
+| [Установка и запуск](installation) | [docs/installation.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/installation.md) |
 | [Нативный порт на Python (один процесс, без внешних сервисов)](native-port) | [docs/native-port.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/native-port.md) |
 | [Демо FreeProxyAPI в десктопном OpenCode: без входа и без ключа](opencode-demo-desktop) | [docs/opencode-demo-desktop.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/opencode-demo-desktop.md) |
 | [OpenCode V2: подключение FreeProxyAPI](opencode) | [docs/opencode.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/opencode.md) |
