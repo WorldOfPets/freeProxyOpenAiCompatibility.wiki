@@ -8,6 +8,7 @@
 - [Авторизация в браузере](auth)
 - [Конфигурация](configuration)
 - [Egress-прокси (opt-in пул)](egress-proxy)
+- [С нуля: установка и первый запрос](getting-started)
 - [Подключение GigaChat (Sber)](gigachat)
 - [Глоссарий](glossary)
 - [Установка и запуск](installation)
