@@ -905,7 +905,7 @@ credentials может печататься в region-секции для диа
   ошибка. При `FP_PROXY_MODE=off` проверка не блокирует запуск.
 
 Типовые ошибки и их разбор — в
-[troubleshooting.md](troubleshooting#egress-прокси).
+[troubleshooting/egress.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/troubleshooting/egress.md).
 
 ## Ограничения
 

@@ -372,7 +372,7 @@ curl -s http://127.0.0.1:8080/v1/chat/completions \
 | `503 provider_not_configured` | Не задан ни `GIGA_AUTH_KEY`, ни пара `GIGA_CLIENT_ID` + `GIGA_CLIENT_SECRET`; либо не читается CA bundle при `GIGA_VERIFY_SSL=true`. |
 | `502 upstream_error` про `function_call without a name` | GigaChat вернул legacy-вызов без имени; OpenAI-клиент такую форму использовать не может. Повторите запрос; если повторяется — проверьте описание функции. |
 
-Подробнее по остальным ошибкам: [troubleshooting.md](troubleshooting#gigachat).
+Подробнее по остальным ошибкам: [providers/gigachat-adapter.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/providers/gigachat-adapter.md).
 
 ## 9. Безопасность
 
