@@ -18,6 +18,7 @@
 - [Portable-релизы (Windows и Linux)](portable)
 - [Провайдеры](providers)
 - [Rate limiting](rate-limiting)
+- [Релиз, версия и CHANGELOG](release)
 - [Troubleshooting](troubleshooting)
 - [Локальный веб-интерфейс (`/ui`)](ui)
 - [Human-in-the-loop верификация](verification)
