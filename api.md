@@ -320,10 +320,13 @@ ASCII-safe: не-ASCII символы экранируются как `\uXXXX`. 
   "version": "0.1.0",
   "environment": "local",
   "uptime_seconds": 42.1,
-  "providers": 3,
+  "providers": 7,
   "paused": false
 }
 ```
+
+`providers` — число configured provider runtime'ов, включая выключенные; в
+стандартном `config/providers.json` их 7.
 
 ### `GET /readyz`
 
@@ -342,6 +345,7 @@ ASCII-safe: не-ASCII символы экранируются как `\uXXXX`. 
 }
 ```
 
+Пример сокращён: `/readyz` перечисляет только включённых провайдеров.
 Публичный `/readyz` не раскрывает коды/латентность/режим upstream'ов.
 Детали доступны в `/admin/status`. При включённой паузе `/readyz` сразу
 отвечает `503` со `status: paused` и `Cache-Control: no-store`, намеренно без

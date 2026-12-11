@@ -300,13 +300,59 @@ Firefox 121+ и Safari 15.4+, а более старые движки показ
 ## Скриншоты
 
 Снимки сделаны с локальным stub-провайдером: реальные аккаунты, `.env` и сеть
-не используются.
+не используются. Desktop — 1440×900, mobile — 390×844; исключение —
+`providers-mobile` (390×1400), чтобы read-only egress-карточка помещалась
+целиком.
 
-![Обзор](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/dashboard-desktop.png)
+### Обзор
 
-![Провайдеры](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/providers-desktop.png)
+![Обзор, desktop](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/dashboard-desktop.png)
 
-![Тёмная тема](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/dashboard-dark.png)
+![Обзор, mobile](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/dashboard-mobile.png)
+
+![Обзор, тёмная тема](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/dashboard-dark.png)
+
+### Вход
+
+![Вход, desktop](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/login-desktop.png)
+
+![Вход, mobile](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/login-mobile.png)
+
+### Провайдеры
+
+![Провайдеры, desktop](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/providers-desktop.png)
+
+![Провайдеры, mobile](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/providers-mobile.png)
+
+### Модели
+
+![Модели, desktop](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/models-desktop.png)
+
+![Модели, mobile](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/models-mobile.png)
+
+### Авторизация
+
+![Авторизация, desktop](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/auth-desktop.png)
+
+![Авторизация, mobile](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/auth-mobile.png)
+
+### Логи
+
+![Логи, desktop](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/logs-desktop.png)
+
+![Логи, mobile](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/logs-mobile.png)
+
+### Playground
+
+![Playground, desktop](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/playground-desktop.png)
+
+![Playground, mobile](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/playground-mobile.png)
+
+### OpenCode
+
+![OpenCode, desktop](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/opencode-desktop.png)
+
+![OpenCode, mobile](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/opencode-mobile.png)
 
 Пересборка:
 
@@ -338,9 +384,11 @@ breaker, статус экспорта auth-файлов и счётчик ло�
 скриншотов, и не читает `.env` и реальные auth-файлы. Для быстрой локальной
 проверки можно ограничить набор: `--viewport 1440 --scheme light`.
 
-Это ручная проверка: она не входит в CI и требует установленного Chromium для
-Playwright. Без браузера скрипт печатает команду установки и завершается с
-кодом 1. Запускайте её локально перед изменениями вёрстки.
+Проверка запускается вручную и по расписанию в workflow `UI layout`
+(`.github/workflows/ui-layout.yml`); в PR CI она не входит, чтобы не ставить
+Chromium на каждый коммит. Перед релизом workflow можно запустить через
+`workflow_dispatch`. Без браузера скрипт печатает команду установки и
+завершается с кодом 1; локально его стоит запускать перед изменениями вёрстки.
 
 ## JSON API
 
