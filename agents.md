@@ -223,6 +223,11 @@ Stateless-подмножество Responses API: `input` (строка/items), 
   tools.
 - `streamUsage` для OpenCode равен `false`; не ожидайте usage-чанков OpenAI во
   время streaming.
+- Sticky chat (`chat_reuse`) по умолчанию выключен. Если он включён у
+  native-провайдера, агенту рекомендуется передавать стабильный
+  `X-Agent-Session` и возвращать assistant-ответ предыдущего хода; без
+  заголовка ключ выводится из первого user-сообщения (короче 8 символов —
+  stateless). См. [providers/sticky-chat.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/providers/sticky-chat.md).
 - Windows-пути (`%APPDATA%`, `%USERPROFILE%`) не поддержаны в Phase 1;
   используйте `--path`.
 
