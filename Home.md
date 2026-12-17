@@ -12,17 +12,14 @@
 | [Авторизация в браузере](auth) | [docs/auth.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/auth.md) |
 | [Конфигурация](configuration) | [docs/configuration.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/configuration.md) |
 | [Egress-прокси (opt-in пул)](egress-proxy) | [docs/egress-proxy.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/egress-proxy.md) |
-| [С нуля: установка и первый запрос](getting-started) | [docs/getting-started.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/getting-started.md) |
-| [Подключение GigaChat (Sber)](gigachat) | [docs/gigachat.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/gigachat.md) |
-| [Глоссарий](glossary) | [docs/glossary.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/glossary.md) |
+| [Быстрый старт: установка и первый запрос](getting-started) | [docs/getting-started.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/getting-started.md) |
+| [Подключение GigaChat (Сбер)](gigachat) | [docs/gigachat.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/gigachat.md) |
 | [Установка и запуск](installation) | [docs/installation.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/installation.md) |
-| [Нативный порт на Python (один процесс, без внешних сервисов)](native-port) | [docs/native-port.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/native-port.md) |
-| [Демо FreeProxyAPI в десктопном OpenCode: без входа и без ключа](opencode-demo-desktop) | [docs/opencode-demo-desktop.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/opencode-demo-desktop.md) |
 | [OpenCode V2: подключение FreeProxyAPI](opencode) | [docs/opencode.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/opencode.md) |
 | [Portable-релизы (Windows и Linux)](portable) | [docs/portable.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/portable.md) |
 | [Провайдеры](providers) | [docs/providers.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/providers.md) |
 | [Rate limiting](rate-limiting) | [docs/rate-limiting.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/rate-limiting.md) |
-| [Релиз, версия и CHANGELOG](release) | [docs/release.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/release.md) |
+| [Исследования провайдеров](research) | [docs/research.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/research.md) |
 | [Troubleshooting](troubleshooting) | [docs/troubleshooting.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/troubleshooting.md) |
 | [Локальный веб-интерфейс (`/ui`)](ui) | [docs/ui.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/ui.md) |
 | [Human-in-the-loop верификация](verification) | [docs/verification.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/verification.md) |
