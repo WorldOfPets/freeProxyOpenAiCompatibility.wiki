@@ -2,21 +2,33 @@
 
 # Локальный веб-интерфейс (`/ui`)
 
-`/ui` — HTML-панель над `/v1` и `/admin` (статус/провайдеры/логи/Playground):
+`/ui` — HTML-панель над `/v1` и `/admin` (статус/провайдеры/логи/«Чат», бывший Playground):
 своя сессия/CSRF/CSP/локальные ассеты/IBM Plex без CDN. См. [api.md](api),
 [egress-proxy.md](egress-proxy), [SECURITY.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/SECURITY.md).
 
 ## Запуск
 
 ```bash
+uv run freeproxy-up
+# свежий/пустой loopback .env: пишет FP_LOCAL_UI=1 (keyless), поднимает шлюз
+# и открывает http://127.0.0.1:8080/ui в браузере; существующий реальный
+# FP_ADMIN_API_KEY сохраняется; если браузер не открылся — откройте URL вручную
+
+uv run freeproxy-up --keyless-ui
+# явно очищает FP_ADMIN_API_KEY с бэкапом и включает keyless loopback UI
+
 uv run freeproxy
-# UI:      http://127.0.0.1:8080/ui
+# ручной запуск с уже настроенным .env; UI: http://127.0.0.1:8080/ui,
 # Swagger: http://127.0.0.1:8080/docs
 ```
 
-Admin key — `FP_ADMIN_API_KEY` из `.env`. Keyless:
-`uv run freeproxy-up --local-ui` чистит ключ в `.env` (бэкап), пишет
-`FP_LOCAL_UI=1`; перезапуск gateway. UI всегда включён, вне OpenAPI.
+`uv run freeproxy-up` на свежем `.env`/пустом `FP_ADMIN_API_KEY` на безопасном loopback по умолчанию готовит keyless UI: очищает
+сгенерированный/пустой admin key (с бэкапом для существующего файла), пишет `FP_LOCAL_UI=1` и после успешного запуска автоматически
+открывает `http://127.0.0.1:8080/ui` в браузере; если браузер не открылся — откройте URL вручную. Существующий реальный
+`FP_ADMIN_API_KEY` **сохраняется** (UI остаётся защищён, бэкап не создаётся) до явного `uv run freeproxy-up --keyless-ui`, который очищает
+ключ с бэкапом и пишет `FP_LOCAL_UI=1`; `--force-env` с существующим реальным admin key ротирует его и сохраняет admin-защиту (keyless не
+включает). Admin-key UI: оставьте/задайте `FP_ADMIN_API_KEY` и `FP_LOCAL_UI=false`, можно запускать
+`uv run freeproxy` напрямую. UI всегда включён, вне OpenAPI.
 
 ## Доступ
 
@@ -31,11 +43,15 @@ Admin key — `FP_ADMIN_API_KEY` из `.env`. Keyless:
    `POST login/logout` — CSRF/`Origin`.
 3. `FP_ADMIN_API_KEY` пуст, `FP_LOCAL_UI` выключен: `403` даже с loopback.
 
-`--local-ui`: отказ при `FP_ADMIN_API_KEY` в окружении; без `--force` —
-не-loopback `FP_HOST`/`--base-url` или `FP_TRUST_PROXY_HEADERS=true`;
-`FP_LOCAL_UI=false/0/no/off` — отказ. Не-loopback/проксируемый хост требует
-admin key; доверие proxy — `FP_TRUST_PROXY_HEADERS`/`FP_TRUSTED_PROXIES`
-([configuration.md](configuration)).
+По умолчанию keyless включается только для свежего `.env`/пустого `FP_ADMIN_API_KEY` на безопасном loopback; существующий реальный
+`FP_ADMIN_API_KEY` сохраняется (с `--force-env` ротируется, admin-защита сохраняется), а на небезопасном хосте/при
+`FP_TRUST_PROXY_HEADERS=true` keyless не включается (WARNING, настройки
+сохраняются). `--keyless-ui` (см. «Запуск») отказывается при непустом `FP_ADMIN_API_KEY` в окружении процесса или там явно заданном ложном
+`FP_LOCAL_UI` (`false`/`0`/`no`/`off`); без `--force` — при не-loopback `FP_HOST` (в `.env` или процессе) либо хосте из `--base-url`,
+либо при `FP_TRUST_PROXY_HEADERS=true`. `--force` обходит только unsafe host/trust-proxy проверку с предупреждением, не отказы из-за
+process environment. Один и тот же хост reverse proxy не определяется и может подставить loopback `Host`: на общем/проксируемом хосте
+admin key обязателен (`FP_ADMIN_API_KEY` + `FP_LOCAL_UI=false`, ручной `uv run freeproxy`); доверие proxy —
+`FP_TRUST_PROXY_HEADERS`/`FP_TRUSTED_PROXIES` ([configuration.md](configuration)).
 
 Сессия — `/ui/*`, `/ui/api/*`, кроме `/ui/static/*` (ассеты без сессии;
 loopback-режим — `Host`/proxy-заголовки/`Origin`).
@@ -86,8 +102,11 @@ error-страницы с сессией — CSRF-токен. Jinja autoescape �
 | `/ui/models` | алиасы/fallback-цепочки/модели |
 | `/ui/auth` | auth-статус/GigaChat credentials/экспорт auth-файлов |
 | `/ui/logs` | ring buffer/фильтры/polling |
-| `/ui/playground` | многоходовой тест-чат через SSE |
+| `/ui/playground` | «Чат» (бывший Playground): многоходовой тест-чат через SSE |
 | `/ui/opencode` | `opencode.jsonc` без ключа |
+
+В верхнем меню первой идёт акцентная кнопка с иконкой **«Чат»** (маршрут `/ui/playground`, прежнее название «Playground»); остальные
+разделы — обычные ссылки. URL, внутренние имена `playground` и ключи `freeproxy.playground.*` не менялись.
 
 Dashboard/providers/models/auth/opencode — серверные, без JS; JS —
 ошибки/лимиты/сброс/экспорт/polling логов/SSE-тест/конфиг. Шаблоны получают
@@ -105,7 +124,7 @@ Dashboard/providers/models/auth/opencode — серверные, без JS; JS �
 `{"paused": bool}`; флаг в памяти процесса (worker'ы не разделяют). Клиентские
 `/v1,/v1/*,/models,/chat/completions,/responses` — `503 gateway_paused`
 (`Retry-After: 30`, `Cache-Control: no-store`), стримы не рвутся; `/ui`,
-`/health` (`paused: true`), `/admin/*`, `/docs` доступны; `/readyz` и Playground
+`/health` (`paused: true`), `/admin/*`, `/docs` доступны; `/readyz` и «Чат»
 — `503`. Switch при запросе: disabled с `aria-busy`; ошибка →
 возврат/inline-ошибка/toast.
 
@@ -147,8 +166,8 @@ cookies/localStorage/WAF; auth/verification вне пула; SOCKS5 — толь
 ![desktop](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/auth-desktop.png) ![mobile](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/auth-mobile.png)
 ### Логи
 ![desktop](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/logs-desktop.png) ![mobile](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/logs-mobile.png)
-### Playground
-![desktop](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/playground-desktop.png) ![mobile](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/playground-mobile.png)
+### Чат (Playground)
+![Чат, desktop](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/playground-desktop.png) ![Чат, mobile](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/playground-mobile.png)
 ### OpenCode
 ![desktop](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/opencode-desktop.png) ![mobile](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/images/ui/opencode-mobile.png)
 
@@ -216,9 +235,15 @@ proxy.
 `safe_url` без userinfo; `last_error` санитизирован пулом; `egress_auth: "direct"`
 ([egress-proxy.md](egress-proxy)).
 
-## SSE-тест чата (Playground)
+## Чат (SSE-тест, бывший Playground)
 
-Playground шлёт историю/стабильный `conversation_id`:
+Раздел «Чат» (маршрут `/ui/playground`) — многоходовой чат; он шлёт историю/стабильный `conversation_id`:
+
+### Форматирование ответов
+
+Ответы ассистента в чате рендерят базовый markdown: `**жирный**`, `__жирный__`, `*курсив*` и `_курсив_`, включая вложенные
+комбинации и `***`. HTML-теги, inline-скрипты и ссылки не интерпретируются и не выполняются. Сообщения пользователя показываются как
+plain text и не форматируются. Копирование ответа и сохранённая в `sessionStorage` история хранят исходный текст с разметкой, а не HTML.
 
 ```json
 {"model":"deepseek/deepseek-chat","messages":[{"role":"user","content":"Привет"},{"role":"assistant","content":"Здравствуйте!"},{"role":"user","content":"Продолжи"}],"conversation_id":"ui-8f14e45f-ceea-4a7b-9a2d-1b2c3d4e5f60","max_tokens":256}
@@ -262,7 +287,7 @@ data:{"message":"Безопасный текст","code":"rate_limit_exceeded"}
 
 `meta.chat_reused`: `true`/`false`/`null` (продолжен/новый/нет статуса). Sticky —
 только у провайдеров с `chat_reuse`; DeepSeek — `deepseek/deepseek-chat`, не
-`auto`. История/настройки — `sessionStorage` (`freeproxy.playground.*`), очистка
+`auto`. История чата/настройки — `sessionStorage` (`freeproxy.playground.*`), очистка
 при login/logout/истечении сессии; не tenant-граница. «Новый диалог» чистит
 transcript, даёт `ui-<uuid>`; при ошибке/отмене assistant-реплика удаляется,
 последняя user возвращается в ввод.
@@ -316,7 +341,7 @@ stdout. Access log `/v1/chat/completions`: метод/путь/статус/дл
 | `401`/`429` вход | Неверный admin key (без эха значения) или 5 ошибок/60с на peer IP; см. «Доступ». |
 | `503 ui_capacity` | 256 слотов заняты; рестарт сбрасывает сессии. |
 | `413 payload_too_large`/`408 request_timeout` | См. «Сессии, CSRF и cookie», «JSON API»; `FP_BODY_READ_TIMEOUT_SECONDS`. |
-| Playground: `400 invalid_model`,`422 messages_too_long`,`422 invalid_max_tokens`, SSE `error`, `503 gateway_paused` | См. «SSE-тест чата (Playground)»; пауза — снять в статус-строке dashboard. |
+| «Чат»: `400 invalid_model`,`422 messages_too_long`,`422 invalid_max_tokens`, SSE `error`, `503 gateway_paused` | См. «Чат (SSE-тест, бывший Playground)»; пауза — снять в статус-строке dashboard. |
 | Логи не обновляются | Polling раз в 2с; см. «Логи». |
 | Скрипт вёрстки без браузера | См. «Проверка стабильности вёрстки» (`chromium`, код 1). |
 
