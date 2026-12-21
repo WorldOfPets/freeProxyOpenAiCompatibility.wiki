@@ -12,7 +12,7 @@
 | [Авторизация в браузере](auth) | [docs/auth.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/auth.md) |
 | [Конфигурация](configuration) | [docs/configuration.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/configuration.md) |
 | [Egress-прокси (opt-in пул)](egress-proxy) | [docs/egress-proxy.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/egress-proxy.md) |
-| [Быстрый старт: установка и первый запрос](getting-started) | [docs/getting-started.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/getting-started.md) |
+| [Быстрый старт: первый запуск за пару минут](getting-started) | [docs/getting-started.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/getting-started.md) |
 | [Подключение GigaChat (Сбер)](gigachat) | [docs/gigachat.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/gigachat.md) |
 | [Установка и запуск](installation) | [docs/installation.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/installation.md) |
 | [OpenCode V2: подключение FreeProxyAPI](opencode) | [docs/opencode.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/opencode.md) |

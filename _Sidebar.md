@@ -8,7 +8,7 @@
 - [Авторизация в браузере](auth)
 - [Конфигурация](configuration)
 - [Egress-прокси (opt-in пул)](egress-proxy)
-- [Быстрый старт: установка и первый запрос](getting-started)
+- [Быстрый старт: первый запуск за пару минут](getting-started)
 - [Подключение GigaChat (Сбер)](gigachat)
 - [Установка и запуск](installation)
 - [OpenCode V2: подключение FreeProxyAPI](opencode)
