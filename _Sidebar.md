@@ -7,6 +7,7 @@
 - [Архитектура](architecture)
 - [Авторизация в браузере](auth)
 - [Конфигурация](configuration)
+- [Desktop-контракт `freeproxy-ctl`](desktop-contract)
 - [Egress-прокси (opt-in пул)](egress-proxy)
 - [Быстрый старт: первый запуск за пару минут](getting-started)
 - [Подключение GigaChat (Сбер)](gigachat)
