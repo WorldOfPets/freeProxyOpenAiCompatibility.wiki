@@ -12,6 +12,7 @@
 | [Авторизация в браузере](auth) | [docs/auth.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/auth.md) |
 | [Конфигурация](configuration) | [docs/configuration.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/configuration.md) |
 | [Desktop-контракт `freeproxy-ctl`](desktop-contract) | [docs/desktop-contract.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/desktop-contract.md) |
+| [Desktop-приложение FreeProxyAPI](desktop) | [docs/desktop.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/desktop.md) |
 | [Egress-прокси (opt-in пул)](egress-proxy) | [docs/egress-proxy.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/egress-proxy.md) |
 | [Быстрый старт: первый запуск за пару минут](getting-started) | [docs/getting-started.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/getting-started.md) |
 | [Подключение GigaChat (Сбер)](gigachat) | [docs/gigachat.md](https://github.com/WorldOfPets/freeProxyOpenAiCompatibility/blob/master/docs/gigachat.md) |
